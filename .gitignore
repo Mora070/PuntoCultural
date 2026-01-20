@@ -1,0 +1,57 @@
+# =========================
+# Sistema / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Flutter / Dart
+# =========================
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+build/
+
+# =========================
+# Android
+# =========================
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# =========================
+# iOS (si algún día lo usas)
+# =========================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/ephemeral/
+
+# =========================
+# Firebase (recomendado si repo es público)
+# =========================
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# =========================
+# Claves y secretos
+# =========================
+*.jks
+key.properties
+secrets.properties
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+*.log
